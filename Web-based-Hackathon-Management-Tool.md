@@ -2,7 +2,7 @@
 
 **Title: Create a web-based hackathon management tool by Mohamoud Ali**
 
-**Presenter:  Alexis Petri from UMKC Provost**
+**Presenter:  Mohamoud Ali from Vin Solutions**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/vin.jpeg)
 

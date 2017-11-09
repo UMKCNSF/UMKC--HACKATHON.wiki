@@ -4,6 +4,8 @@
 
 **Presenter:  Alexis Petri from UMKC Provost**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/HR.png)
+
 ### Problem statement:
 
 UMKC will need a tool that will manage the 1,500+ documents collected and used to support the university’s Higher Learning Commission Accreditation Reaffirmation process. Help us keep UMKC accredited! 

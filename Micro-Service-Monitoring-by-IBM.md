@@ -2,6 +2,8 @@
 
 **Title: Micro Service Monitoring by IBM**
 
+**Attendees:Paul-John, Mayank Raj, Srini Bhagavan**
+
 **Presenter: Paul John from IBM**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/IBM.png)

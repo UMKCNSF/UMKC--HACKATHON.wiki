@@ -43,4 +43,11 @@ When someone wants to view/listen to the talks about specific topics, they must 
 1. "TED profile". Mashable.com. June 27, 2011. Retrieved December 20, 2014. 
 2. "TED reaches its billionth video view!". TED Blog. November 13, 2012. Retrieved December 20, 2014.
 
+### Questions:
+
+Please create an issue on Github with usecase-id
+or 
+email to: vyq4b@mail.umkc.edu
+
+
 

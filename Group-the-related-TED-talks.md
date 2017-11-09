@@ -32,7 +32,7 @@ When someone wants to view/listen to the talks about specific topics, they must 
      4. Evaluate the model with Confusion Matric, Accuracy, F-measure and Receiver Operating Characteristic (ROC) while doing classification.
      5. Visualize the cluster points using any machine learning visualization library
 
-## Additional points for innovation
+### Additional points for innovation
 
 ### References: 
 

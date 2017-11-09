@@ -4,7 +4,7 @@
 
 **Pradyumna from GPC**
 
-**Presenter:  Mohamoud Ali**
+**Presenter: Matthew Velazquez**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/GPC.png)
 

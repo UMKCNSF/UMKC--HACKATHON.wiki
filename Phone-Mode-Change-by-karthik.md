@@ -26,3 +26,8 @@ Do you remember those moments where your phone rings during class and you scramb
 
     · The app should sense the user’s location, (e.g. church, home etc.) using the Google Maps API. If a user adds an event to a calendar (e.g. Google Calendar, Outlook), the app should be aware of the event timing/location and change the mode accordingly. For example, if the user is attending a meeting, the app should be aware of this and switch the mobile to silent during the meeting
 
+### Questions:
+
+Please create an issue on Github with usecase-id
+or 
+email to: kvxc5@mail.umkc.edu

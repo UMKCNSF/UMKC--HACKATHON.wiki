@@ -4,6 +4,8 @@
 
 **Presenter:  Vijay Walunj from H&R block**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/HR.png)
+
 ## Problem statement:
 
 Create a social media interface where users can interact and share updates on their investments.
@@ -29,5 +31,4 @@ Feel free to use any mobile OS / Web of your choice.
 
 Note 👍  Additional points for innovation
 
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/HR.png)
 

@@ -33,3 +33,9 @@ How did the team work together?
 ### Bonus: 
 
 Create ALKS (AirLift Key Services) for managing AWS resources for teams. Open source code you may reuse: https://github.com/search?utf8=%E2%9C%93&q=alks&type=
+
+### Questions:
+
+Please create an issue on Github with usecase-id
+or 
+email to: mohamoud.ali@vinsolutions.com

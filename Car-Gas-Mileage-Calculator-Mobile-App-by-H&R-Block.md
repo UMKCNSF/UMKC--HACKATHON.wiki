@@ -39,10 +39,8 @@ https://developers.google.com/maps/documentation/distance-matrix
 
 ![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/download.png)
 
-##Questions:
+### Questions:
 
 Please create an issue on Github with usecase-id
-
 or 
-
 email to: vijay.walnuj@hrblock.com

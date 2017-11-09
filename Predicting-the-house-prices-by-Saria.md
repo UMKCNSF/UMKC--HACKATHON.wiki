@@ -4,6 +4,8 @@
 
 **Presenter: Saria Goudarzvand**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/SCE.png)
+
 # House Price Prediction
 
 This use case challenges you to predict the final price of a house. There are 79 columns in the given dataset. One important step in any analysis is to decide which feature should receive the analysis. Feature engineering is one step which can aid this process. Feature engineering allows for you to add/update the crime rate feature. You are welcome to experiment with additional features to see how different combinations may change the result.

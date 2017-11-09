@@ -44,4 +44,8 @@ API URL Explanations: https://developers.google.com/places/web-service/search
 
 Good luck
 
+### Questions:
 
+Please create an issue on Github with usecase-id
+or 
+email to: sgoudarzvand@mail.umkc.edu

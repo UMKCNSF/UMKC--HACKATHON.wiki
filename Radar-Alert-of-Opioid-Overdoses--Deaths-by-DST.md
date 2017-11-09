@@ -31,5 +31,9 @@ http://www.kansascity.com/opinion/editorials/article129885844.html
 
 http://kcur.org/post/deadly-opioid-fentanyl-making-inroads-kansas-city-area#stream/0
 
+### Questions:
 
+Please create an issue on Github with usecase-id
+or 
+email to: KHoward1@dstsystems.com
 

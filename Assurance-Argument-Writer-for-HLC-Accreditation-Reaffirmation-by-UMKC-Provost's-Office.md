@@ -48,3 +48,10 @@ The winning tool will one that meets all of the document submission, retrieval, 
 
 Note 👍  Additional points for innovation
 
+### Questions:
+
+Please create an issue on Github with usecase-id
+or 
+email to: petria@umkc.edu
+
+

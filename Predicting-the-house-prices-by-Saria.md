@@ -44,4 +44,4 @@ API URL Explanations: https://developers.google.com/places/web-service/search
 
 Good luck
 
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/SCE.png)
+

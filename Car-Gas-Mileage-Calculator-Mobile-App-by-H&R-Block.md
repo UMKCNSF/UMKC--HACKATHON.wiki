@@ -4,6 +4,8 @@
 
 **Presenter:  Vijay Walunj from H&R block**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/HR.png)
+
 ## Problem statement:
 
 Car mileage is one of the statistics car owners use.
@@ -27,7 +29,6 @@ You can have multiple screens such as show mileage, add gas, update gas, add mil
 
 Feel free to use any mobile OS of your choice
 
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/HR.png)
 
 Note 👍  Additional points for innovation
 

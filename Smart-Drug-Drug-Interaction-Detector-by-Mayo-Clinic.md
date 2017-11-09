@@ -4,6 +4,8 @@
 
 **Presenter:  Fiechen from Mayo Clinic**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/MC.png)
+
 ### Problem statement:
 
      •Drug-Drug interaction may decrease how well your medications work, may increase the side effects, or even increase the blood level and possible toxicity

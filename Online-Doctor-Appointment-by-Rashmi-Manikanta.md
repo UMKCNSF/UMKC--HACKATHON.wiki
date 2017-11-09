@@ -2,9 +2,12 @@
 
 **Title: Online Doctor Appointment by Rashmi/Manikanta**
 
-**Presenter:  Manikanta Maddula/Rashmi Tripati**
+**Attendees: Brett Gaines, Kyle Harper, Manikanta Maddula**
 
-![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/SCE.png)
+**Presenter:  Manikanta Maddula**
+
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/cerner.jpg)
+
 
 ### Problem Statement: 
 

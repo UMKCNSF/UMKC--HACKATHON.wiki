@@ -44,5 +44,3 @@ The winning tool will one that meets all of the document submission, retrieval, 
 
 Note 👍  Additional points for innovation
 
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/Propel.png)
-

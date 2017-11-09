@@ -4,7 +4,7 @@
 
 **Presenter:  Alexis Petri from UMKC Provost**
 
-![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/HR.png)
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/Propel.png)
 
 ### Problem statement:
 

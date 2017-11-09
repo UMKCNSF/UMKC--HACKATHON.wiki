@@ -29,6 +29,6 @@ Use Natural Language Processing techniques to build the application
 
 The application should display the Name and Contact Details of the Retrieved Documents
 
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/SCE.png)
+
 
 

@@ -26,17 +26,13 @@ When someone wants to view/listen to the talks about specific topics, they must 
 
 ### Model Implementation and Evaluation:
 
-    1. Develop and implement a model on your datasets using any machine learning tools (TensorFlow, Spark MLlib, Weka, R, etc.)
+     1. Develop and implement a model on your datasets using any machine learning tools (TensorFlow, Spark MLlib, Weka, R, etc.)
+     2. Perform training, testing and n-fold cross validation
+     3. Evaluate the model with Error Sum of Squares (SSE) while doing clustering
+     4. Evaluate the model with Confusion Matric, Accuracy, F-measure and Receiver Operating Characteristic (ROC) while doing classification.
+     5. Visualize the cluster points using any machine learning visualization library
 
-    2. Perform training, testing and n-fold cross validation
-
-    3. Evaluate the model with Error Sum of Squares (SSE) while doing clustering
-
-    4. Evaluate the model with Confusion Matric, Accuracy, F-measure and Receiver Operating Characteristic (ROC) while doing classification.
-
-    5. Visualize the cluster points using any machine learning visualization library
-
-### Additional points for innovation
+## Additional points for innovation
 
 ### References: 
 
@@ -48,6 +44,3 @@ When someone wants to view/listen to the talks about specific topics, they must 
 Please create an issue on Github with usecase-id
 or 
 email to: vyq4b@mail.umkc.edu
-
-
-

@@ -4,6 +4,8 @@
 
 **Presenter: Karthik**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/SCE.png)
+
 ![]()
 
 ### Problem Statement:
@@ -23,6 +25,4 @@ Do you remember those moments where your phone rings during class and you scramb
     · At other locations, the phone should switch to ringing mode.
 
     · The app should sense the user’s location, (e.g. church, home etc.) using the Google Maps API. If a user adds an event to a calendar (e.g. Google Calendar, Outlook), the app should be aware of the event timing/location and change the mode accordingly. For example, if the user is attending a meeting, the app should be aware of this and switch the mobile to silent during the meeting
-
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/SCE.png)
 

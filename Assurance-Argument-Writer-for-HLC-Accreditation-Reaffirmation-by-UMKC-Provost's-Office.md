@@ -2,6 +2,8 @@
 
 **Title: Assurance Argument Writer for HLC Accreditation Reaffirmation by UMKC Provost's Office**
 
+**Attendees: Alexis Petri, Buddy Pennington**
+
 **Presenter:  Alexis Petri from UMKC Provost**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/Propel.png)

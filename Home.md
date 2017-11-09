@@ -1,6 +1,6 @@
 # **Welcome to Hackathon Fall'17**
 
-1-HR-MileageCalculator:    [Car Gas Mileage Calculator Mobile App](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Car-Gas-Mileage-Calculator-Mobile-App-by-H&R-Bloack)
+1-HR-MileageCalculator:    [Car Gas Mileage Calculator Mobile App](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Car-Gas-Mileage-Calculator-Mobile-App-by-H&R-Block)
 
 2-HR-FinancialInspiration:    [Financial Inspiration](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Financial-Inspiration-by-H&R-Block)
 
@@ -22,7 +22,7 @@
 
 11-CU-DoctorAppointment:   [Online Doctor Appointment](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Online-Doctor-Appointment-by-Rashmi-Manikanta)
 
-12-UM-PhoneMode:   [Phone Mode Change](https://github.com/UUMKCNSF/UMKC--HACKATHON/wiki/Phone-Mode-Change-by-karthik)
+12-UM-PhoneMode:   [Phone Mode Change](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Phone-Mode-Change-by-karthik)
 
 13-UM-BillingSystem:   [ToyBees Billing and Recommendation System](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/ToyBees-Billing-and-Recommendation-System-by-Sidrah)
 

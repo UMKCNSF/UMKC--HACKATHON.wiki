@@ -4,6 +4,8 @@
 
 **Presenter:  Sourish Dasgupta founder of H&R Rygbee**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/RG.png)
+
 ## Application Specifications:
 
      1. User logs in to the system and gets a recommendation for books subscribed by the library that s/he is enrolled in (push).
@@ -31,5 +33,4 @@
 
 If I search/high-rate/share a book on "Applications of Neural Network", then books of the title "Support Vector Machines in Computer Vision" should also be recommended by the system.
 
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/Rygbee.png)
 

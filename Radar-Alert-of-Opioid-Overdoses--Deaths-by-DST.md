@@ -2,6 +2,8 @@
 
 **Title: Radar Alert of Opioid Overdoses/ Deaths by DST**
 
+**Attendees: Katy Howard, Todd Brees**
+
 **Presenter:  Katy Howard from DST**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/dst.jpg)

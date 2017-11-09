@@ -51,3 +51,8 @@ Resource: https://en.wikipedia.org/wiki/Microservices
 Note 👍  Additional points for innovation
 
 
+### Questions:
+
+Please create an issue on Github with usecase-id
+or 
+email to: mraj@us.ibm.com, srinib@us.ibm.com and  pkutty@us.ibm.com

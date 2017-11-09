@@ -2,7 +2,7 @@
 
 **Title: Car Gas Mileage Calculator Mobile App by H&R Block**
 
-**Attendees: Vijay Walunj, Malathy, Tim Brownfield** 
+**Attendees: Vijay Walunj, Malathy Krishnan, Tim Brownfield** 
 
 **Presenter:  Vijay Walunj from H&R block**
 
@@ -38,3 +38,11 @@ References:
 https://developers.google.com/maps/documentation/distance-matrix
 
 ![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/download.png)
+
+##Questions:
+
+Please create an issue on Github with usecase-id
+
+or 
+
+email to: vijay.walnuj@hrblock.com

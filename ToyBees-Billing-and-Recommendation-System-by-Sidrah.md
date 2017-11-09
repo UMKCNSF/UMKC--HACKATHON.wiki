@@ -23,6 +23,10 @@ Create a Billing and Recommendation System for a toy store where the price range
 
 Note 👍  Additional points for innovation
 
+### Questions:
 
+Please create an issue on Github with usecase-id
+or 
+email to: sjhv6@mail.umkc.edu
 
 

@@ -2,6 +2,8 @@
 
 **Title: Car Gas Mileage Calculator Mobile App by H&R Block**
 
+**Attendees: Vijay Walunj, Malathy, Tim Brownfield** 
+
 **Presenter:  Vijay Walunj from H&R block**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/HR.png)

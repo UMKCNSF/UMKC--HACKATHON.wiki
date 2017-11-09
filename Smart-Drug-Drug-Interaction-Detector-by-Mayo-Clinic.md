@@ -65,5 +65,3 @@ Example
 ![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/F3.png)
 
 Note 👍  Additional points for innovation
-
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/mayo.png)

@@ -4,6 +4,8 @@
 
 **Presenter:  Katy Howard from DST**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/dst.jpg)
+
 ### “Oware Radar” App - use data to build an awareness app:
 
 A Web-based- drag-and-drop UI to give police, EMR’s and pharmacies showing areas in KC for high usage of opioids.

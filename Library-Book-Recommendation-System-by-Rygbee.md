@@ -2,6 +2,8 @@
 
 **Title: Library Book Recommendation System by Rygbee**
 
+**Sourish Das Gupta founder of Rygbee**
+
 **Presenter:  Raj Anantharaman**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/RG.png)

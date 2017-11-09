@@ -24,7 +24,7 @@
 
 12-UM-PhoneMode:   [Phone Mode Change](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/wiki/Phone-Mode-Change-by-karthik)
 
-13-UM-BillingSystem:   [ToyBees Billing and Recommendation System](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/wiki/ToyBees-Billing-and-Recommendation-System-by-Sidrah)
+13-UM-BillingSystem:   [ToyBees Billing and Recommendation System](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/ToyBees-Billing-and-Recommendation-System-by-Sidrah)
 
 
 14-UM-Resume:   [Resume Filtering](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/wiki/Resume-Filtering-by-Megha)

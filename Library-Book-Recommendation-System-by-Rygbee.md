@@ -2,7 +2,7 @@
 
 **Title: Library Book Recommendation System by Rygbee**
 
-**Presenter:  Sourish Dasgupta founder of H&R Rygbee**
+**Presenter:  Raj Anantharaman**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/RG.png)
 

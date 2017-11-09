@@ -28,3 +28,10 @@ Patient should have the option to select a hospital based on the type of doctor,
 Platform for a meeting between a patient and doctor via a webcam and getting proper consultation on medications.
 
 Platform should also provide messaging capabilities between the doctor and the patient for any quick questions/advice.
+
+### Questions:
+
+Please create an issue on Github with usecase-id
+or 
+email to: manikanta.maddula@gmail.com
+

@@ -4,6 +4,8 @@
 
 **Presenter: Paul John from IBM**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/IBM.png)
+
 ## Problem statement:
 
 Cloud services are embracing the concept of microservices, which Wikipedia defines as "a variant of the service-oriented architecture’s (SOA) architectural style that structures an application as a collection of loosely coupled services." There are many factors that contribute to the success of a microservices architecture. One of these is high availability. A paid service that hopes to retain its customers should maintain high availability numbers and, when situations arise that create downtime, DevOps engineers need to be alerted so that service can be restored. Imagine the impact on customers every minute that Facebook is unavailable!
@@ -46,5 +48,4 @@ Resource: https://en.wikipedia.org/wiki/Microservices
 
 Note 👍  Additional points for innovation
 
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/IBM.png)
 

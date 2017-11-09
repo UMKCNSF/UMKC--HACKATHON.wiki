@@ -29,6 +29,11 @@ Use Natural Language Processing techniques to build the application
 
 The application should display the Name and Contact Details of the Retrieved Documents
 
+### Questions:
+
+Please create an issue on Github with usecase-id
+or 
+email to: mnbpc@mail.umkc.edu
 
 
 

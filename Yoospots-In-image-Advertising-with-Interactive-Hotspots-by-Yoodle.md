@@ -2,7 +2,9 @@
 
 **Title: Yoospots-In-image Advertising with Interactive Hotspots by Yoodle**
 
-**Presenter:  Raj Anantharaman**
+**Attendees: Raj Anantharaman**
+
+**Presenter:  Raj Anantharaman from Yoodle**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/YOOdle.png)
 

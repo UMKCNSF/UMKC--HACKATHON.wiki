@@ -43,5 +43,5 @@ Chabot: Sure, have a nice day.
 
 Note 👍  Additional points for innovation
 
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/GPC.png)
+
 

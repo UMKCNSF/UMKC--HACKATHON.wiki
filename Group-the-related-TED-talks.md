@@ -1,6 +1,6 @@
 **Use case id: 15-UM-TedTalks**
 
-**Title: Group-Related TED talks**
+**Title: Group the related TED talks**
 
 **Presenter:  Vijaya Kumari Yeruva**
 

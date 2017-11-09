@@ -4,6 +4,8 @@
 
 **Presenter: Karthik**
 
+![]()
+
 ### Problem Statement:
 
 Do you remember those moments where your phone rings during class and you scramble to turn it off? Perhaps this has happened in a meeting or during an interview. Have you ever been on a flight and realized that you’ve forgotten to switch to airplane mode? Have you ever missed a phone call because you had not switched from silent mode? A mobile application that addresses these issues would be helpful.

@@ -2,7 +2,7 @@
 
 **Title: Smart Drug-Drug Interaction Detector by Mayo Clinic**
 
-**Presenter:  Fiechen from Mayo Clinic**
+**Presenter:  Matthew Velazquez**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/MC.png)
 

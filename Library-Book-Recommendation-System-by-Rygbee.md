@@ -35,4 +35,10 @@
 
 If I search/high-rate/share a book on "Applications of Neural Network", then books of the title "Support Vector Machines in Computer Vision" should also be recommended by the system.
 
+### Questions:
+
+Please create an issue on Github with usecase-id
+or 
+email to: sourish.rygbee@gmail.com
+
 

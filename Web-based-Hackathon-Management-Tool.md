@@ -2,6 +2,8 @@
 
 **Title: Create a web-based hackathon management tool by Mohamoud Ali**
 
+**Attendees: Mohomoud Ali**
+
 **Presenter:  Mohamoud Ali from Vin Solutions**
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/vin.jpeg)

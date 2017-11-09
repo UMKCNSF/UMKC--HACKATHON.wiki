@@ -4,6 +4,8 @@
 
 **Presenter:  Manikanta Maddula/Rashmi Tripati**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/SCE.png)
+
 ### Problem Statement: 
 
 Most of the time a patient needs to visit a doctor, but not on an urgent basis because the disease is not on a serious level. For infections of a small magnitude it will be really helpful if a patient gets a platform where one can consult with the doctor through mobile webcam and get their medications. This will, in turn, save time for the patient.

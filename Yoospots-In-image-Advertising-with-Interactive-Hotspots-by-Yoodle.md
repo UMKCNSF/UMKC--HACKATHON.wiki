@@ -4,6 +4,8 @@
 
 **Presenter:  Raj Anantharaman**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/YOOdle.png)
+
 Application Specification:
 
 1) The ability to detect combination of objects (e.g. Lionel Messi and Adidas logo, Virat Kohli and Puma)
@@ -16,6 +18,6 @@ Application Specification:
 
 5) The ability to report in real time
 
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/YOOdle.png)
+
 
 

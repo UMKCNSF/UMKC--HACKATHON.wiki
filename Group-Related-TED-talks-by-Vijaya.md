@@ -4,6 +4,8 @@
 
 **Presenter:  Vijaya Kumari Yeruva**
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/SCE.png)
+
 ## Problem statement:
 
 TED talks are very inspiring, and many people are motivated by them. The talks are available online for free. In June 2011, TED Talks' combined viewing figure stood at more than 500 million, [1] and by November 2012, these talks have been watched over one billion times worldwide [2].
@@ -41,5 +43,4 @@ When someone wants to view/listen to the talks about specific topics, they must 
 1. "TED profile". Mashable.com. June 27, 2011. Retrieved December 20, 2014. 
 2. "TED reaches its billionth video view!". TED Blog. November 13, 2012. Retrieved December 20, 2014.
 
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/SCE.png)
 

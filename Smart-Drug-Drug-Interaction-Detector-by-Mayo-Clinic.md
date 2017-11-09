@@ -65,3 +65,10 @@ Example
 ![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/F3.png)
 
 Note 👍  Additional points for innovation
+
+### Questions:
+
+Please create an issue on Github with usecase-id
+or 
+email to:  Shen.Feichen@mayo.edu
+

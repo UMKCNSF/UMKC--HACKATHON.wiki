@@ -2,7 +2,7 @@
 
 **Title: Smart Drug-Drug Interaction Detector by Mayo Clinic**
 
-**Feichen Shen from Mayo Clinic**
+**Attendees: Feichen Shen from Mayo Clinic**
 
 **Presenter:  Matthew Velazquez**
 

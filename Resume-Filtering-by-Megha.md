@@ -1,8 +1,11 @@
+
 **Use case id: 14-UM-Resume**
 
 **Title: Resume Filtering**
 
 **Presenter: Megha Nagabhushan**
+
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Logos/SCE.png)
 
 ### Motivation: 
 

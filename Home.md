@@ -18,7 +18,7 @@
 
 9-GP-SupportTeam:    [Support team interface](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Support-team-interface%C2%A0by-Pradyumna)
 
-10-VI-Hackathon:   [Usecase-10](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Usecase-10)
+10-VI-Hackathon:   [Web based Hackathon Management Tool](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Web-based-Hackathon-Management-Tool)
 
 11-CU-DoctorAppointment:   [Online Doctor Appointment](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Online-Doctor-Appointment-by-Rashmi-Manikanta)
 

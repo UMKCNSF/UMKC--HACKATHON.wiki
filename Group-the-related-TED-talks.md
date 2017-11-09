@@ -1,6 +1,6 @@
 **Use case id: 15-UM-TedTalks**
 
-**Title: Group-Related TED talks by Vijaya**
+**Title: Group-Related TED talks**
 
 **Presenter:  Vijaya Kumari Yeruva**
 
@@ -40,8 +40,8 @@ When someone wants to view/listen to the talks about specific topics, they must 
 
 ### References: 
 
-1. "TED profile". Mashable.com. June 27, 2011. Retrieved December 20, 2014. 
-2. "TED reaches its billionth video view!". TED Blog. November 13, 2012. Retrieved December 20, 2014.
+1. ["TED profile"](http://mashable.com/2011/06/27/ted-anniversary/). Mashable.com. June 27, 2011. Retrieved December 20, 2014. 
+2. ["TED reaches its billionth video view!"](http://blog.ted.com/2012/11/13/ted-reaches-its-billionth-video-view/). TED Blog. November 13, 2012. Retrieved December 20, 2014.
 
 ### Questions:
 

@@ -21,5 +21,9 @@ Application Specification:
 5) The ability to report in real time
 
 
+### Questions:
 
+Please create an issue on Github with usecase-id
+or 
+email to: raj@yoodle.com
 

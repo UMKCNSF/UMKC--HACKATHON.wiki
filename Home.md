@@ -26,13 +26,8 @@
 
 13-UM-BillingSystem:   [ToyBees Billing and Recommendation System](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/ToyBees-Billing-and-Recommendation-System-by-Sidrah)
 
-
 14-UM-Resume:   [Resume Filtering](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Resume-Filtering-by-Megha)
 
-
-15-UM-TedTalks:   [Group the related TED talks](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Group-Related-TED-talks-by-Vijaya)
-
+15-UM-TedTalks:   [Group the related TED talks](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Group-the-related-TED-talks)
 
 16-UM-HousePrice:   [TPredicting the house prices ](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Predicting-the-house-prices-by-Saria)
-
-

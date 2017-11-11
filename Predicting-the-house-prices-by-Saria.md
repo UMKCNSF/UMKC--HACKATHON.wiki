@@ -32,7 +32,7 @@ Let’s have a look at the steps involved in the process:
 
 ### Detailed information about how to update crime feature column
 
-You can use Google Big Query API to search a string or zip code to get the most relevant information. Once you get the result, you have several options to go through. The simplest approach would be to consider the first result and then analyze the text to see if it is positive or negative.
+You can use Google API to search a string or zip code to get the most relevant information. Once you get the result, you have several options to go through. The simplest approach would be to consider the first result and then analyze the text to see if it is positive or negative.
 
 ### Dataset: 
 

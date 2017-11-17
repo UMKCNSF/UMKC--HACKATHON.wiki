@@ -62,7 +62,7 @@ Vinuthna Gummadi, Esha Mayuri, Merwan Abdelmajeed
 
 Second Prize:
 
-![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/Jam2.JPG)
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/JAM2.JPG)
 
 Team Members:
 

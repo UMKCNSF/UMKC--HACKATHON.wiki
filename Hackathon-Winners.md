@@ -1,6 +1,6 @@
 # Winners
 
-## PITCH
+## PITCH category
 
 # First Prize:
 
@@ -53,7 +53,7 @@ Devender Sarda, Nageswara Rao Nandigama, Syed Moin, Revanth Chakilam
 
 [Presentation](https://drive.google.com/file/d/13duWpzQwLoL4pS-4PqrkVeT_M5meSi8b/view)
 
-##  JAM
+##  JAM Category
 
 # First Prize:
 

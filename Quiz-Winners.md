@@ -1,4 +1,3 @@
-# QUIZ Winners
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/Q1.JPG)
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/Q2.JPG)

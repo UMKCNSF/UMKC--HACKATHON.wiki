@@ -1,5 +1,3 @@
-# Winners
-
 ## PITCH category
 
 # First Prize:

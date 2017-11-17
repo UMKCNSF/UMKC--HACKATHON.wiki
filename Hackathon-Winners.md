@@ -6,6 +6,8 @@ First Prize:
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/W1.JPG)
 
+[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Micro-Service-Monitoring-by-IBM)
+
 Team Members:
 
 Yong Zheng, Charles Paul, Patel Harshil
@@ -20,6 +22,7 @@ Second Prize:
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/W2.JPG)
 
+[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Yoospots-In-image-Advertising-with-Interactive-Hotspots-by-Yoodle)
 Team Members:
 
 Shalin Patel, Kolhe Khushbu, Reddy Shwetcha
@@ -34,6 +37,7 @@ Third Prize:
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/W3.JPG)
 
+[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Web-based-Hackathon-Management-Tool)
 Team Members:
 
 Devender Sarda, Nageswara Rao Nandigama, Syed Moin, Revanth Chakilam
@@ -50,6 +54,8 @@ First Prize:
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/Jam1.JPG)
 
+[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Car-Gas-Mileage-Calculator-Mobile-App-by-H&R-Block)
+
 Team Members:
 
 Vinuthna Gummadi, Esha Mayuri, Merwan Abdelmajeed
@@ -63,6 +69,8 @@ Vinuthna Gummadi, Esha Mayuri, Merwan Abdelmajeed
 Second Prize:
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/JAM2.JPG)
+
+[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Micro-Service-Monitoring-by-IBM)
 
 Team Members:
 

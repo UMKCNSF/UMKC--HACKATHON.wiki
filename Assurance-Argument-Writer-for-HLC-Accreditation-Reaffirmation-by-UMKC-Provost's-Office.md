@@ -16,6 +16,8 @@ UMKC will need a tool that will manage the 1,500+ documents collected and used t
 
 There are two main interactions for the tool. Document Submission: 
 
+
+
 1. A form that will allow UMKC committee members to submit documents. It should be able to handle different types of documents, such as text, doc, pdf, image, and spreadsheet. UMKC committee members should also be able to provide descriptive information that includes department, document name, document year, HLC category, justification, and submitter. 
 
 2. Upon submission, the tool will do the following: 

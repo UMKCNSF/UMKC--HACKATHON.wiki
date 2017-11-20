@@ -10,7 +10,11 @@
 
 ### Team Members:
 
-Yong Zheng, Charles Paul, Patel Harshil
+Yong Zheng, yhzz63@mail.umkc.edu
+
+Charles Paul, pscy9f@mail.umkc.edu
+
+Patel Harshil, hlp2k5@mail.umkc.edu
 
 [Source Code](https://github.com/MonkeyCanCode/Hackathon_2017_Fall)
 
@@ -27,7 +31,11 @@ Yong Zheng, Charles Paul, Patel Harshil
 
 ### Team Members:
 
-Shalin Patel, Kolhe Khushbu, Reddy Shwetcha
+Shalin Patel, sjprtm@mail.umkc.edu
+
+Kolhe Khushbu	kkvcm@mail.umkc.edu
+
+Reddy Shwetcha svhx8@mail.umkc.edu
 
 [Source Code](https://github.com/shalin51/Yoospots-In-image-Advertising-with-Interactive-Hotspots)
 
@@ -43,7 +51,13 @@ Shalin Patel, Kolhe Khushbu, Reddy Shwetcha
 
 ### Team Members:
 
-Devender Sarda, Nageswara Rao Nandigama, Syed Moin, Revanth Chakilam
+Sarda, Devender, dspc8@mail.umkc.edu
+
+Nageswara Rao Nandigama, nrnxh9@mail.umkc.edu
+
+Syed Moin, slrp3@mail.umkc.edu
+
+Revanth Chakilam, rcww4@mail.umkc.edu
 
 [Source Code](https://github.com/umkchackathon/umkchackathon.github.io)
 
@@ -61,7 +75,11 @@ Devender Sarda, Nageswara Rao Nandigama, Syed Moin, Revanth Chakilam
 
 ### Team Members:
 
-Vinuthna Gummadi, Esha Mayuri, Merwan Abdelmajeed
+Vinuthna Gummadi, vgggf@mail.umkc.edu
+
+Esha Mayuri, em7gh@mail.umkc.edu
+
+Merwan Abdelmajeed, maagd4@mail.umkc.edu
 
 [Source Code](https://github.com/HackathonPinnacle)
 
@@ -77,7 +95,13 @@ Vinuthna Gummadi, Esha Mayuri, Merwan Abdelmajeed
 
 ### Team Members:
 
-Sibi Chakravarthy Ramesh, Balaji Natarajan, Barath Naravula Loganathan,Vamshi
+Sibi Chakravarthy Ramesh, sr284@mail.umkc.edu
+
+Balaji Natarajan, bnqm6@mail.umkc.edu
+
+Barath Naravula Loganathan,bnzt6@mail.umkc.edu
+
+Vamshi
 
 [Source Code](https://github.com/hackathon-2K17-CloudConquerors/docker-monitor)
 

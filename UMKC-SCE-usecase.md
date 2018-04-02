@@ -1,0 +1,37 @@
+# Use case:
+
+## Process the Reddit data set to extract hot topics in the news
+
+* The goal is to process the Reddit threads dataset to understand the hot topic people are talking about.
+
+* After extracting top 10 news out of your dataset, use Google Apito search through the google and find the most related pictures to the extracted news.
+
+* For detecting hot topics in the Reddit dataset, you may go for topic detection approach or clustering approach.
+
+## Refer to this link to read about 
+
+### Reddit site: https://en.wikipedia.org/wiki/Reddit
+
+### Link to the dataset: https://mega.nz/#F!NtsCGTgD!urXdXLJ6yITYdWEdWN-H1w
+
+### Explanations of the dataset:
+
+* text: text of the comment
+
+* id: unique ID of the comment
+
+* subreddit: subreddit that the thread belongs tometa: meta tag assigned to the subreddit of the thread inconfig.json
+
+* time: timestamp of the threadauthor: username of the author of the thread
+
+* ups: number of ups the thread has received
+
+* downs: number of downs the thread has received
+
+* author link karma: the author's link karma
+
+* author comment karma: the author's comment karma
+
+* author is gold:1if the author has gold status,
+
+* 0 otherwise

@@ -16,6 +16,9 @@ Email & SMS Alerts
 Weather API, Google Maps 
 Machine Learning Algorithms
 
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/SGML1.png)
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/SGML2.png)
+
 References
 
 https://plantmethods.biomedcentral.com/track/pdf/10.1186/s13007-017-0173-7?site=plantmethods.biomedcentral.com

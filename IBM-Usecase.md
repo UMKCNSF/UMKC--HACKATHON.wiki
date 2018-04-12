@@ -28,7 +28,7 @@
 
 * an additional point will be given for simplicity of UI and properly formatted output result
 
-**### **References:
+### References:
 
 Jenkins https://jenkins.io/Ansible 
 

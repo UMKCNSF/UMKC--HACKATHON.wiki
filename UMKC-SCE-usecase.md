@@ -16,26 +16,24 @@
 
 ### Link to the dataset: 
 
-**https://mega.nz/#F!NtsCGTgD!urXdXLJ6yITYdWEdWN-H1w**
+* **https://mega.nz/#F!NtsCGTgD!urXdXLJ6yITYdWEdWN-H1w**
 
-### Explanations of the dataset:
+* ### Explanations of the dataset:
 
-* text: text of the comment
+* **text: text of the comment**
 
-* id: unique ID of the comment
+* **id: unique ID of the comment**
 
-* subreddit: subreddit that the thread belongs tometa: meta tag assigned to the subreddit of the thread inconfig.json
+* **subreddit: subreddit that the thread belongs tometa: meta tag assigned to the subreddit of the thread inconfig.json**
 
-* time: timestamp of the threadauthor: username of the author of the thread
+* **time: timestamp of the threadauthor: username of the author of the thread**
 
-* ups: number of ups the thread has received
+* **ups: number of ups the thread has received**
 
-* downs: number of downs the thread has received
+* **downs: number of downs the thread has received**
 
-* author link karma: the author's link karma
+* **author link karma: the author's link karma**
 
-* author comment karma: the author's comment karma
+* **author comment karma: the author's comment karma**
 
-* author is gold:1if the author has gold status,
-
-* 0 otherwise
+* **the author is gold: 1if the author has gold status, 0 otherwise**

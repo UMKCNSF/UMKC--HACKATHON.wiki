@@ -12,11 +12,11 @@
 
 ### Reddit site: 
 
-**https://en.wikipedia.org/wiki/Reddit**
+https://en.wikipedia.org/wiki/Reddit
 
 ### Link to the dataset: 
 
-* **https://mega.nz/#F!NtsCGTgD!urXdXLJ6yITYdWEdWN-H1w**
+https://mega.nz/#F!NtsCGTgD!urXdXLJ6yITYdWEdWN-H1w
 
 * ### Explanations of the dataset:
 

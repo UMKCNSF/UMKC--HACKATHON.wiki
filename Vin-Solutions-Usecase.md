@@ -22,3 +22,6 @@ Given used car images, your solution must predict either:
 ### References: 
 
 You may also refer to available machine learning or deep learning algorithms
+
+
+# NOTE: The dataset will be shared after the use case assignment.

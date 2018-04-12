@@ -20,4 +20,8 @@ https://www.kaggle.com/mczielinski/bitcoin-historical-data/data
 
 ### References:
 
-https://coinmarketcap.com/https://www.coindesk.com/price/https://en.wikipedia.org/wiki/Bitcoin
+https://coinmarketcap.com/
+
+https://www.coindesk.com/price/
+
+https://en.wikipedia.org/wiki/Bitcoin

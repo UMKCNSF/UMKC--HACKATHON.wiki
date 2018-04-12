@@ -22,12 +22,14 @@
 
 11-YO-Gun&KnifeDetector:   [Gun and Knife Detector](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Yoodle-Usecase-II)
 
-12-UM-PhoneMode:   [Phone Mode Change](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Phone-Mode-Change-by-karthik)
+12-UM-SmartGardenML:   [Smart Garden using Machine Learning](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Smart-Garden-ML-Usecase)
 
-13-UM-BillingSystem:   [ToyBees Billing and Recommendation System](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/ToyBees-Billing-and-Recommendation-System-by-Sidrah)
+13-UM-SmartGardenAR:   [Smart Garden using Augmented Reality](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Smart-Gardening-Usecase)
 
-14-UM-Resume:   [Resume Filtering](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Resume-Filtering-by-Megha)
+14-UM-SmartGardenMITScratch:   [Smart Garden using MIT Scratch](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Smart-Garden-using-Scratch)
 
-15-UM-TedTalks:   [Group the related TED talks](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Group-the-related-TED-talks)
+15-UM-ChatBot:   [Group the related TED talks](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/UMKC-SCE-Chatbot)
 
-16-UM-HousePrice:   [TPredicting the house prices ](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Predicting-the-house-prices-by-Saria)
+16-UM-BitCoinPrediction:  [BitCoin Predication](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/UMKC-SCE-Bitcoin-Prediction)
+
+17-UM-RedditHotTopics:  [BitCoin Predication](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/UMKC-SCE-usecase)

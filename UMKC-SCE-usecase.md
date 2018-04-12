@@ -1,39 +1,47 @@
-# RedditHotTopics:
+### Use case: Process the Reddit data set to extract hot topics in the news.
 
-## Process the Reddit data set to extract hot topics in the news
+The goal is to process the Reddit threads dataset to understand the hot topic people are talking about.
 
-* The goal is to process the Reddit threads dataset to understand the hot topic people are talking about.
+After extracting top 10 news out of your dataset, use Google API to search through the google and find the most related pictures to the extracted news.
 
-* After extracting top 10 news out of your dataset, use Google Apito search through the google and find the most related pictures to the extracted news.
+For detecting hot topics in the Reddit dataset, you may go for topic detection approach or clustering approach. Refer to this link to read about 
 
-* For detecting hot topics in the Reddit dataset, you may go for topic detection approach or clustering approach.
+### Reddit site: https://en.wikipedia.org/wiki/Reddit 
 
-## Refer to this link to read about 
+### Link to the dataset: https://mega.nz/#F!NtsCGTgD!urXdXLJ6yITYdWEdWN-H1w
 
-### Reddit site: 
+### Headers are:
 
-https://en.wikipedia.org/wiki/Reddit
+'text', 'title', 'url', 'id', 'subreddit', 'meta', 'time', 'author', 'ups', 'downs', 'authorlinkkarma', 'authorcommentkarma', 'authorisgold'
 
-### Link to the dataset: 
+### Explanations of the dataset:
 
-https://mega.nz/#F!NtsCGTgD!urXdXLJ6yITYdWEdWN-H1w
+**text: text of the thread**
 
-* ### Explanations of the dataset:
+**title: the title of the thread**
 
-* **text: text of the comment**
+**URL: URL of the thread**
 
-* **id: unique ID of the comment**
+**id: unique ID of the thread**
 
-* **subreddit: subreddit that the thread belongs tometa: meta tag assigned to the subreddit of the thread inconfig.json**
+**subreddit: subreddit that the thread belongs to**
 
-* **time: timestamp of the threadauthor: username of the author of the thread**
+**meta: meta tag assigned to the subreddit of the thread in config.json**
 
-* **ups: number of ups the thread has received**
+**time: timestamp of the thread**
 
-* **downs: number of downs the thread has received**
+**author: username of the author of the thread**
 
-* **author link karma: the author's link karma**
+**ups: number of ups the thread has received**
 
-* **author comment karma: the author's comment karma**
+**downs: number of downs the thread has received**
 
-* **the author is gold: 1if the author has gold status, 0 otherwise**
+**authorlinkkarma: the author's link karma**
+
+**authorcommentkarma: the author's comment karma**
+
+**authorized: 1 if the author has gold status, 0 otherwise**
+
+### References:
+
+https://github.com/linanqiu/reddit-dataset

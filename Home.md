@@ -1,26 +1,26 @@
 # **Welcome to Hackathon Fall'17**
 
-1-HR-MileageCalculator:    [Car Gas Mileage Calculator Mobile App](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Car-Gas-Mileage-Calculator-Mobile-App-by-H&R-Block)
+1-HR-SleepPatternAnalysis:    [Sleep Pattern Analysis](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Sleep-Patterns-Analysis-Usecase)
 
-2-HR-FinancialInspiration:    [Financial Inspiration](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Financial-Inspiration-by-H&R-Block)
+2-HR-RequestLogAnalysis:    [Request Log Analysis](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Request-Log-Analysis-Usecase)
 
-3-IB-Microservice:   [Micro Service Monitoring](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Micro-Service-Monitoring-by-IBM)
+3-HR-DealsWebsite:   [Deals Website](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/DealsWebsite-usecase)
 
-4-PR-ArgumentWriter:   [Assurance Argument Writer for HLC Accreditation Reaffirmation](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Assurance-Argument-Writer-for-HLC-Accreditation-Reaffirmation-by-UMKC-Provost's-Office)
+4-HR-CommunityConnect:   [CommunityConnect](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/CommunityConnect-Usecase)
 
-5-DS-RadarAlert:    [Radar Alert of Opioid Overdoses Deaths](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Radar-Alert-of-Opioid-Overdoses--Deaths-by-DST)
+5-VI-TradeIn:    [TradeIn](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Vin-Solutions-Usecase)
 
-6-RY-LibraryRecommendation:    [Library Book Recommendation System](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Library-Book-Recommendation-System-by-Rygbee)
+6-IB-UpdateClusterTool:    [Cluster Update Tool](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/IBM-Usecase)
 
-7-YO-YooSpots:    [Yoospots In image Advertising with Interactive Hotspots](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Yoospots-In-image-Advertising-with-Interactive-Hotspots-by-Yoodle)
+7-HO-AdministratorReport:    [Administrator Report](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/hogan-usecase)
 
-8-MA-DrugInteraction:    [Smart Drug Drug Interaction Detector](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Smart-Drug-Drug-Interaction-Detector-by-Mayo-Clinic)
+8-SE-MultiPost:    [MultiPost](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Multipost-usecase)
 
-9-GP-SupportTeam:    [Support team interface](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Support-team-interface%C2%A0by-Pradyumna)
+9-DS-OpoidOverdose:    [Opoid Overdose](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/DST-usecase)
 
-10-VI-Hackathon:   [Web based Hackathon Management Tool](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Web-based-Hackathon-Management-Tool)
+10-YO-GuardianAlngel:   [Guardian Alngel](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/yoodle-usecase)
 
-11-CU-DoctorAppointment:   [Online Doctor Appointment](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Online-Doctor-Appointment-by-Rashmi-Manikanta)
+11-YO-Gun&KnifeDetector:   [Gun and Knife Detector](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Yoodle-Usecase-II)
 
 12-UM-PhoneMode:   [Phone Mode Change](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Phone-Mode-Change-by-karthik)
 

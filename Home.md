@@ -1,4 +1,4 @@
-# **Welcome to Hackathon Fall'17**
+# **Welcome to Hackathon Spring'18**
 
 1-HR-SleepPatternAnalysis:    [Sleep Pattern Analysis](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Sleep-Patterns-Analysis-Usecase)
 

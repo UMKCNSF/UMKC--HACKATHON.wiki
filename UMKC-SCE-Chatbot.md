@@ -9,7 +9,9 @@ Almost a simulation of academic advisor plus additional features. Currently, CSE
 
 ### Features:
 
-**A chatbot application that has the following featuresA simple conversation about location, weather and basic information about UMKC**
+A chatbot application that has the following features:
+
+**A simple conversation about location, weather and basic information about UMKC**
 
 **Provide the academic advisor about course details and suggesting the best course.**
 

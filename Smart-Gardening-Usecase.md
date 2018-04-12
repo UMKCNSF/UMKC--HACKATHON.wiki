@@ -6,10 +6,14 @@ The aim of this use case is to design android application which is based on augm
 
 ### Features
 Unity, Euphoria, 3D Max
+
 Image Recognition through ClarifaiAndroid Application
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/SGAR.png)
+![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/SGAR2.png)
 
 ### References
 
 http://www.krystleyoung.com/ar-glasses-plant-care-app/
+
 https://tei.acm.org/2014/wip/wip-casalegno.pdf
 

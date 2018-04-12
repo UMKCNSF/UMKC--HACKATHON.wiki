@@ -1,4 +1,4 @@
-# Use case:
+# RedditHotTopics:
 
 ## Process the Reddit data set to extract hot topics in the news
 

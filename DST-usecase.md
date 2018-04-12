@@ -1,5 +1,3 @@
-# UMKC Spring Hackathon2018
-
 ## Opioid OverdosePredictive Model
 
 ### Possible steps involved in the process

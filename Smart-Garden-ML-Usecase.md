@@ -25,3 +25,4 @@ https://plantmethods.biomedcentral.com/track/pdf/10.1186/s13007-017-0173-7?site=
 
 https://www.fastcompany.com/40468146/machine-learning-helps-small-farmers-identify-plant-pests-and-diseases
 
+https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/Images/Smart%20Garden%20Use%20Cases.pptx

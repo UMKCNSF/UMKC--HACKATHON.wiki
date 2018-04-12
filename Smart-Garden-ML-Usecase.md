@@ -22,5 +22,6 @@ Machine Learning Algorithms
 References
 
 https://plantmethods.biomedcentral.com/track/pdf/10.1186/s13007-017-0173-7?site=plantmethods.biomedcentral.com
+
 https://www.fastcompany.com/40468146/machine-learning-helps-small-farmers-identify-plant-pests-and-diseases
 

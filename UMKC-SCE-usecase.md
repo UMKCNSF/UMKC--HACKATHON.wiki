@@ -10,9 +10,13 @@
 
 ## Refer to this link to read about 
 
-### Reddit site: https://en.wikipedia.org/wiki/Reddit
+### Reddit site: 
 
-### Link to the dataset: https://mega.nz/#F!NtsCGTgD!urXdXLJ6yITYdWEdWN-H1w
+**https://en.wikipedia.org/wiki/Reddit**
+
+### Link to the dataset: 
+
+**https://mega.nz/#F!NtsCGTgD!urXdXLJ6yITYdWEdWN-H1w**
 
 ### Explanations of the dataset:
 

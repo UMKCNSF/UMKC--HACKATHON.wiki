@@ -9,9 +9,12 @@
 
 ### Team Members:
 
-Mehta Avni,avnimehta@mail.umkc.edu	
+Mehta Avni,avnimehta@mail.umkc.edu
+	
 Muppala Trinadha,trm35c@mail.umkc.edu
+
 Thomson Erich	emt9q7@mail.umkc.edu
+
 Charles, Paul	pscy9f@mail.umkc.edu	
 
 [Source Code](https://github.com/AvniM/UMKC-Spring-2018-Hackathon/tree/master/Source)
@@ -30,8 +33,11 @@ Charles, Paul	pscy9f@mail.umkc.edu
 ### Team Members:
 
 Sayed Khushal Shah, ssqn7@mail.umkc.edu	
-Sidrah Junaid, sjhv6@mail.umkc.edu	
-Zeenat Tariq, zt2gc@mail.umkc.edu	
+
+Sidrah Junaid, sjhv6@mail.umkc.edu
+	
+Zeenat Tariq, zt2gc@mail.umkc.edu
+	
 Syed Jawad Shah, shs6g7@mail.umkc.edu
 
 [Source Code](https://github.com/zeenatkhushal/hackathon2018)
@@ -49,7 +55,9 @@ Syed Jawad Shah, shs6g7@mail.umkc.edu
 ### Team Members:
 
 Shalin,	sjprtm@mail.umkc.edu	
+
 Khushbu Kolhe,	kkvcm@gmail.com	
+
 Geo,	gwrn2@mail.umkc.edu
 
 [Source Code](https://github.com/shalin51/Hackathon_2018)
@@ -69,8 +77,11 @@ Geo,	gwrn2@mail.umkc.edu
 ### Team Members:
 
 Ruthvic	rpmgz@mail.umkc.edu	
+
 sneha	smccr@mail.umkc.edu	
+
 swati	ss3m6@mail.umkc.edu	
+
 cameron	cjlth5@mail.umkc.edu
 
 [Source Code](https://github.com/Ruthvicp/CommunityConnect_HackathonS18/tree/master/DriftersConnect)

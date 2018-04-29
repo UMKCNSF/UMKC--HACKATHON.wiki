@@ -28,7 +28,7 @@ Charles, Paul	pscy9f@mail.umkc.edu
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/hackaroo2018/pitch2.jpg)
 
 
-[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Yoospots-In-image-Advertising-with-Interactive-Hotspots-by-Yoodle)
+[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/DST-usecase)
 
 ### Team Members:
 
@@ -42,15 +42,15 @@ Syed Jawad Shah, shs6g7@mail.umkc.edu
 
 [Source Code](https://github.com/zeenatkhushal/hackathon2018)
 
-[Youtube](https://youtu.be/yE2RJvVMMfg)
+[Youtube](https://www.youtube.com/watch?v=ftNdHD8cexk&feature=youtu.be)
 
-[Presentation](https://docs.google.com/presentation/d/1m1aDZj9QVEgVYtNQ-8EJQU-mC5nFdyK3c8wDgmLJJng/edit?usp=sharing)
+[Presentation(https://github.com/zeenatkhushal/hackathon2018/blob/master/Hackathon%20Final%20presentation%20.pptx)
 
 # Third Prize:
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/hackaroo2018/pitch3.jpg)
 
-[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Web-based-Hackathon-Management-Tool)
+[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/IBM-Usecase)
 
 ### Team Members:
 
@@ -66,13 +66,13 @@ Geo,	gwrn2@mail.umkc.edu
 
 [Presentation](https://docs.google.com/presentation/d/1m1aDZj9QVEgVYtNQ-8EJQU-mC5nFdyK3c8wDgmLJJng/edit?usp=sharing)
 
-##  JAM Category
+##  JAM Category and Audience Choice Award
 
 # First Prize:
 
 ![](https://github.com/UMKCNSF/UMKC--HACKATHON/blob/master/hackaroo2018/jam2.jpg)
 
-[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Car-Gas-Mileage-Calculator-Mobile-App-by-H&R-Block)
+[Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/CommunityConnect-Usecase)
 
 ### Team Members:
 

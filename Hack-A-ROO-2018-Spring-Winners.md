@@ -6,7 +6,6 @@
 
 [Usecase](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Yoodle-Usecase-II)
 
-
 ### Team Members:
 
 Mehta Avni,avnimehta@mail.umkc.edu

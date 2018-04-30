@@ -16,9 +16,10 @@
 
 [Hackathon Event Album](https://drive.google.com/drive/u/1/folders/1q4WQEbByH5iT3In_VNvGr2jQRfQ4ynXZ)
 
-### **Team**
+### **Team Details**
 
 [Industry Partners and Organizers](https://drive.google.com/file/d/1TaAzMNuK6Z_2Dn4pI-WNobNQ-I1Rs3pR/view?usp=sharing)
+
 **Use Cases**
 
 * 1-HR-SleepPatternAnalysis:    [Sleep Pattern Analysis](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Sleep-Patterns-Analysis-Usecase)

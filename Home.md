@@ -1,5 +1,24 @@
 * [2018 Spring Hack-A-Roo]()
 
+### **Event**
+
+### Kick-off (PPT and Video)
+
+[Kick-off Presentation](https://umkc.box.com/s/gc560g644rl2rj2dnrkfmzyj4fb5xa38)
+
+[Kick-off Meeting facebook live Video](https://www.facebook.com/umkchackathon/videos/2094312707455328/)
+
+### Grand Finale (PPT and Video)
+
+[Grand finale Presentation](https://umkc.box.com/s/139vmlvg9fvayuyqclqoxud9row5onh1)
+
+[Grand finale facebook live Video](https://www.facebook.com/umkchackathon/videos/2097645697122029/)
+
+[Hackathon Event Album](https://drive.google.com/drive/u/1/folders/1q4WQEbByH5iT3In_VNvGr2jQRfQ4ynXZ)
+
+### **Team**
+
+[Industry Partners and Organizers](https://drive.google.com/file/d/1TaAzMNuK6Z_2Dn4pI-WNobNQ-I1Rs3pR/view?usp=sharing)
 **Use Cases**
 
 * 1-HR-SleepPatternAnalysis:    [Sleep Pattern Analysis](https://github.com/UMKCNSF/UMKC--HACKATHON/wiki/Sleep-Patterns-Analysis-Usecase)
@@ -130,22 +149,6 @@ cameron	cjlth5@mail.umkc.edu
 
 [Presentation](https://drive.google.com/file/d/162jtBDObtSKwmwEdXoce9YLdgP-YJwXs/view?usp=sharing)
 
-### **Event**
 
-### Kick-off (PPT and Video)
-
-[Presentation](https://umkc.box.com/s/gc560g644rl2rj2dnrkfmzyj4fb5xa38)
-[Video](https://www.facebook.com/umkchackathon/videos/2094312707455328/)
-
-### Grand Finale (PPT and Video)
-
-[Presentation](https://umkc.box.com/s/139vmlvg9fvayuyqclqoxud9row5onh1)
-[Video](https://www.facebook.com/umkchackathon/videos/2097645697122029/)
-
-[Google Pics](https://drive.google.com/drive/u/1/folders/1q4WQEbByH5iT3In_VNvGr2jQRfQ4ynXZ)
-
-### **Team**
-
-[Industry Partners and Organizers](https://drive.google.com/file/d/1TaAzMNuK6Z_2Dn4pI-WNobNQ-I1Rs3pR/view?usp=sharing)
 
 
